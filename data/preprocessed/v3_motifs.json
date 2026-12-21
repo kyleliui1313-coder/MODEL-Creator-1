@@ -1,0 +1,1268 @@
+{
+  "motifs": [
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Canyon-Pickup",
+      "count": 63
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Canyon-Pickup",
+      "count": 52
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3034",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -24.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Papaya-LM",
+      "count": 26
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3034",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -8.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Papaya-LM",
+      "count": 26
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3034",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            8.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Papaya-LM",
+      "count": 26
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3034",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            24.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Papaya-LM",
+      "count": 26
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Papaya-LM",
+      "count": 21
+    },
+    {
+      "host_part": "99781",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 19
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3795",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -16.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 18
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3795",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 18
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3795",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            16.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 18
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Canyon-Pickup",
+      "count": 16
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            0.8,
+            8.8
+          ]
+        },
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            8.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Canyon-Pickup",
+      "count": 16
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3832",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -32.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Brera",
+      "count": 16
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3832",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -16.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Brera",
+      "count": 16
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3832",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Brera",
+      "count": 16
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3832",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            16.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Brera",
+      "count": 16
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3832",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            32.0,
+            4.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Brera",
+      "count": 16
+    },
+    {
+      "host_part": "99781",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 6,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 6,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 15
+    },
+    {
+      "host_part": "99781",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 15
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Papaya-LM",
+      "count": 14
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Riviera-Targa",
+      "count": 14
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "03-Midnight-Six",
+      "count": 14
+    },
+    {
+      "host_part": "99781",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 6,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 6,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 12
+    },
+    {
+      "host_part": "99781",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 12
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Canyon-Pickup",
+      "count": 10
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Papaya-LM",
+      "count": 8
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "05-Metro-Shuttle",
+      "count": 8
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 6
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Solstice",
+      "count": 6
+    },
+    {
+      "host_part": "99780",
+      "children": [
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            0.8,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            0.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Brera",
+      "count": 6
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "03-Midnight-Six",
+      "count": 6
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Brera",
+      "count": 5
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Brera",
+      "count": 5
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            0.8,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            8.8,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            8.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "01-Canyon-Pickup",
+      "count": 4
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Corsa-Barchetta",
+      "count": 4
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Corsa-Barchetta",
+      "count": 4
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "98138",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "02-Riviera-Targa",
+      "count": 4
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "03-Delta",
+      "count": 4
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "03-Delta",
+      "count": 4
+    },
+    {
+      "host_part": "4070",
+      "children": [
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -4.0,
+            5.6
+          ]
+        }
+      ],
+      "example_car": "05-Laguna",
+      "count": 4
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "3069b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -12.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "05-Volt-LM",
+      "count": 4
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -12.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "6141",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "08-Glacier-Rally",
+      "count": 4
+    },
+    {
+      "host_part": "99781",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 6,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 6,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "03-Delta",
+      "count": 3
+    },
+    {
+      "host_part": "99781",
+      "children": [
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -4.0,
+            -4.0,
+            8.8
+          ]
+        },
+        {
+          "part_id": "3070b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            4.0,
+            -4.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "03-Delta",
+      "count": 3
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "14769",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            -8.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "03-Brooklands",
+      "count": 2
+    },
+    {
+      "host_part": "44728",
+      "children": [
+        {
+          "part_id": "14769",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            -0.0,
+            -8.0,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "03-Brooklands",
+      "count": 2
+    },
+    {
+      "host_part": "99207",
+      "children": [
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            0.8,
+            8.8
+          ]
+        },
+        {
+          "part_id": "2412b",
+          "rel_rot_idx": 2,
+          "rel_pos_mm": [
+            0.0,
+            8.8,
+            8.8
+          ]
+        }
+      ],
+      "example_car": "06-Velocity-GP",
+      "count": 2
+    }
+  ],
+  "count": 48
+}

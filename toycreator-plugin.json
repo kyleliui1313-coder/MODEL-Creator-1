@@ -1,0 +1,13 @@
+{
+  "id": "creator-1",
+  "name": "MODEL-Creator-1",
+  "displayName": "Creator 1 · AI 造车",
+  "version": "1.0.0",
+  "author": "kyleliui1313-coder",
+  "description": "9.23M 轻量纯 LDraw 车辆拼装决策模型（3.2 mm 多视图规划 + 候选排序 + 0.05 mm 真实零碰撞校验 + 6 向 SNOT 外壳）。",
+  "homepage": "https://github.com/kyleliui1313-coder/MODEL-Creator-1",
+  "downloadUrl": "https://github.com/kyleliui1313-coder/MODEL-Creator-1/releases/latest",
+  "action": "creator-model",
+  "endpoint": "http://127.0.0.1:8765",
+  "modelFile": "creator1-v1-9m.pt"
+}

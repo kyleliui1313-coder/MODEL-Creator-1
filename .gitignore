@@ -1,0 +1,13 @@
+# Keep large model checkpoints in GitHub Releases (not git history)
+*.pt
+*.pth
+*.onnx
+*.npz
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db

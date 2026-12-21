@@ -1,0 +1,5789 @@
+{
+  "format": "toycreator-assembly",
+  "version": 2,
+  "id": "58d5f4a7-fe80-4b44-98de-26431391ec30",
+  "name": "v3_spyder8_coral_open",
+  "instances": [
+    {
+      "id": "seed-midfloor",
+      "partId": "3036",
+      "position": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-spine-r",
+      "partId": "3035",
+      "position": [
+        -48.0,
+        19.2,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-spine-f",
+      "partId": "3035",
+      "position": [
+        48.0,
+        19.2,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-bmp-r",
+      "partId": "3034",
+      "position": [
+        -72.0,
+        22.4,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-bmp-f",
+      "partId": "3034",
+      "position": [
+        72.0,
+        22.4,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-axblk-rear",
+      "partId": "3701",
+      "position": [
+        -48.0,
+        16.0,
+        4.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-axle-rear",
+      "partId": "3707",
+      "position": [
+        -48.0,
+        12.0,
+        0.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#1b1f24",
+      "visible": true
+    },
+    {
+      "id": "seed-rim-rear-L",
+      "partId": "18976",
+      "position": [
+        -48.0,
+        12.0,
+        28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "color": "#c8cfd6",
+      "visible": true
+    },
+    {
+      "id": "seed-tire-rear-L",
+      "partId": "18977",
+      "position": [
+        -48.0,
+        12.0,
+        30.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "color": "#1b1f24",
+      "visible": true
+    },
+    {
+      "id": "seed-rim-rear-R",
+      "partId": "18976",
+      "position": [
+        -48.0,
+        12.0,
+        -28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#c8cfd6",
+      "visible": true
+    },
+    {
+      "id": "seed-tire-rear-R",
+      "partId": "18977",
+      "position": [
+        -48.0,
+        12.0,
+        -30.4
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#1b1f24",
+      "visible": true
+    },
+    {
+      "id": "seed-axblk-front",
+      "partId": "3701",
+      "position": [
+        48.0,
+        16.0,
+        4.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-axle-front",
+      "partId": "3707",
+      "position": [
+        48.0,
+        12.0,
+        0.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#1b1f24",
+      "visible": true
+    },
+    {
+      "id": "seed-rim-front-L",
+      "partId": "18976",
+      "position": [
+        48.0,
+        12.0,
+        28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "color": "#c8cfd6",
+      "visible": true
+    },
+    {
+      "id": "seed-tire-front-L",
+      "partId": "18977",
+      "position": [
+        48.0,
+        12.0,
+        30.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "color": "#1b1f24",
+      "visible": true
+    },
+    {
+      "id": "seed-rim-front-R",
+      "partId": "18976",
+      "position": [
+        48.0,
+        12.0,
+        -28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#c8cfd6",
+      "visible": true
+    },
+    {
+      "id": "seed-tire-front-R",
+      "partId": "18977",
+      "position": [
+        48.0,
+        12.0,
+        -30.4
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#1b1f24",
+      "visible": true
+    },
+    {
+      "id": "seed-tab-r-L",
+      "partId": "3023b",
+      "position": [
+        -60.0,
+        22.4,
+        16.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-tab-r-R",
+      "partId": "3023b",
+      "position": [
+        -60.0,
+        22.4,
+        -16.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-tab-f-L",
+      "partId": "3023b",
+      "position": [
+        60.0,
+        22.4,
+        16.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-tab-f-R",
+      "partId": "3023b",
+      "position": [
+        60.0,
+        22.4,
+        -16.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#262b33",
+      "visible": true
+    },
+    {
+      "id": "seed-arch-r-L",
+      "partId": "18974",
+      "position": [
+        -48.0,
+        35.2,
+        24.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "seed-arch-r-R",
+      "partId": "18974",
+      "position": [
+        -48.0,
+        35.2,
+        -24.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "seed-arch-f-L",
+      "partId": "18974",
+      "position": [
+        48.0,
+        35.2,
+        24.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "seed-arch-f-R",
+      "partId": "18974",
+      "position": [
+        48.0,
+        35.2,
+        -24.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t1-p",
+      "partId": "3031",
+      "position": [
+        0.0,
+        19.2,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t2-p",
+      "partId": "3795",
+      "position": [
+        0.0,
+        22.4,
+        24.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t2-pm",
+      "partId": "3795",
+      "position": [
+        0.0,
+        22.4,
+        -24.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t8-p",
+      "partId": "3031",
+      "position": [
+        -48.0,
+        25.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t11-p",
+      "partId": "3666",
+      "position": [
+        0.0,
+        25.6,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t11-pm",
+      "partId": "3666",
+      "position": [
+        0.0,
+        25.6,
+        -20.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t13-p",
+      "partId": "3460",
+      "position": [
+        68.0,
+        28.8,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t14-p",
+      "partId": "3666",
+      "position": [
+        -76.0,
+        28.8,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t15-p",
+      "partId": "3460",
+      "position": [
+        -8.0,
+        28.8,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t15-pm",
+      "partId": "3460",
+      "position": [
+        -8.0,
+        28.8,
+        -20.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t16-p",
+      "partId": "3666",
+      "position": [
+        -60.0,
+        28.8,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t17-p",
+      "partId": "3022",
+      "position": [
+        32.0,
+        22.4,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t18-p",
+      "partId": "3023b",
+      "position": [
+        76.0,
+        25.6,
+        16.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t18-pm",
+      "partId": "3023b",
+      "position": [
+        76.0,
+        25.6,
+        -16.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t21-p",
+      "partId": "3031",
+      "position": [
+        40.0,
+        28.8,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t24-p",
+      "partId": "3010",
+      "position": [
+        0.0,
+        32.0,
+        28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t24-pm",
+      "partId": "3010",
+      "position": [
+        0.0,
+        32.0,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t25-p",
+      "partId": "3035",
+      "position": [
+        -48.0,
+        32.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t26-p",
+      "partId": "3666",
+      "position": [
+        0.0,
+        32.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t26-pm",
+      "partId": "3666",
+      "position": [
+        0.0,
+        32.0,
+        -20.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-beltline-t27-p",
+      "partId": "3031",
+      "position": [
+        64.0,
+        32.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-snot_hosts-t28-p",
+      "partId": "44728",
+      "position": [
+        76.0,
+        35.2,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#1c2026",
+      "visible": true
+    },
+    {
+      "id": "v3-snot_hosts-t29-p",
+      "partId": "44728",
+      "position": [
+        -76.0,
+        35.2,
+        16.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#1c2026",
+      "visible": true
+    },
+    {
+      "id": "v3-snot_hosts-t29-pm",
+      "partId": "44728",
+      "position": [
+        -76.0,
+        35.2,
+        -16.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#1c2026",
+      "visible": true
+    },
+    {
+      "id": "v3-rear_struct-t32-p",
+      "partId": "3020",
+      "position": [
+        -56.0,
+        35.2,
+        8.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-rear_struct-t32-pm",
+      "partId": "3020",
+      "position": [
+        -56.0,
+        35.2,
+        -8.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-rear_struct-t33-p",
+      "partId": "3666",
+      "position": [
+        -56.0,
+        38.4,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-rear_struct-t33-pm",
+      "partId": "3666",
+      "position": [
+        -56.0,
+        38.4,
+        -20.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-rear_struct-t35-p",
+      "partId": "3666",
+      "position": [
+        -56.0,
+        38.4,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-rear_struct-t35-pm",
+      "partId": "3666",
+      "position": [
+        -56.0,
+        38.4,
+        -4.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-rear_struct-t37-p",
+      "partId": "3023b",
+      "position": [
+        -72.0,
+        32.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-rear_struct-t37-pm",
+      "partId": "3023b",
+      "position": [
+        -72.0,
+        32.0,
+        -20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t38-p",
+      "partId": "11477",
+      "position": [
+        48.0,
+        28.8,
+        12.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t38-pm",
+      "partId": "11477",
+      "position": [
+        48.0,
+        28.8,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t39-p",
+      "partId": "11477",
+      "position": [
+        48.0,
+        28.8,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t39-pm",
+      "partId": "11477",
+      "position": [
+        48.0,
+        28.8,
+        -4.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t40-p",
+      "partId": "6636",
+      "position": [
+        -48.0,
+        41.6,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t40-pm",
+      "partId": "6636",
+      "position": [
+        -48.0,
+        41.6,
+        -4.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t41-p",
+      "partId": "6636",
+      "position": [
+        -48.0,
+        41.6,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t41-pm",
+      "partId": "6636",
+      "position": [
+        -48.0,
+        41.6,
+        -20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t42-p",
+      "partId": "2412b",
+      "position": [
+        76.0,
+        38.4,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#2a2f38",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t43-p",
+      "partId": "2412b",
+      "position": [
+        44.0,
+        38.4,
+        24.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#2a2f38",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t43-pm",
+      "partId": "2412b",
+      "position": [
+        44.0,
+        38.4,
+        -24.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#2a2f38",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t44-p",
+      "partId": "6636",
+      "position": [
+        0.0,
+        35.2,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t44-pm",
+      "partId": "6636",
+      "position": [
+        0.0,
+        35.2,
+        -20.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t45-p",
+      "partId": "2412b",
+      "position": [
+        60.0,
+        35.2,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#2a2f38",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t46-p",
+      "partId": "2412b",
+      "position": [
+        68.0,
+        35.2,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#2a2f38",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t47-p",
+      "partId": "15068",
+      "position": [
+        32.0,
+        28.8,
+        8.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t47-pm",
+      "partId": "15068",
+      "position": [
+        32.0,
+        28.8,
+        -8.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t48-p",
+      "partId": "2412b",
+      "position": [
+        52.0,
+        38.4,
+        24.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#2a2f38",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t48-pm",
+      "partId": "2412b",
+      "position": [
+        52.0,
+        38.4,
+        -24.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#2a2f38",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t49-p",
+      "partId": "3069b",
+      "position": [
+        64.0,
+        35.2,
+        12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t49-pm",
+      "partId": "3069b",
+      "position": [
+        64.0,
+        35.2,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t50-p",
+      "partId": "11477",
+      "position": [
+        64.0,
+        28.8,
+        28.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t50-pm",
+      "partId": "11477",
+      "position": [
+        64.0,
+        28.8,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t51-p",
+      "partId": "6636",
+      "position": [
+        -24.0,
+        38.4,
+        28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t51-pm",
+      "partId": "6636",
+      "position": [
+        -24.0,
+        38.4,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t52-p",
+      "partId": "6636",
+      "position": [
+        -40.0,
+        38.4,
+        12.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t52-pm",
+      "partId": "6636",
+      "position": [
+        -40.0,
+        38.4,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t53-p",
+      "partId": "6636",
+      "position": [
+        16.0,
+        35.2,
+        28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t53-pm",
+      "partId": "6636",
+      "position": [
+        16.0,
+        35.2,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t54-p",
+      "partId": "63864",
+      "position": [
+        68.0,
+        32.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_large-t54-pm",
+      "partId": "63864",
+      "position": [
+        68.0,
+        32.0,
+        -20.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t55-p",
+      "partId": "3070b",
+      "position": [
+        76.0,
+        35.2,
+        12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t55-pm",
+      "partId": "3070b",
+      "position": [
+        76.0,
+        35.2,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t56-p",
+      "partId": "54200",
+      "position": [
+        36.0,
+        25.6,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t56-pm",
+      "partId": "54200",
+      "position": [
+        36.0,
+        25.6,
+        -20.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t57-p",
+      "partId": "3070b",
+      "position": [
+        -36.0,
+        32.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t57-pm",
+      "partId": "3070b",
+      "position": [
+        -36.0,
+        32.0,
+        -20.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t58-p",
+      "partId": "3070b",
+      "position": [
+        -60.0,
+        32.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t58-pm",
+      "partId": "3070b",
+      "position": [
+        -60.0,
+        32.0,
+        -20.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t59-p",
+      "partId": "3070b",
+      "position": [
+        60.0,
+        28.8,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t59-pm",
+      "partId": "3070b",
+      "position": [
+        60.0,
+        28.8,
+        -20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t60-p",
+      "partId": "3070b",
+      "position": [
+        -68.0,
+        25.6,
+        12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t60-pm",
+      "partId": "3070b",
+      "position": [
+        -68.0,
+        25.6,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t61-p",
+      "partId": "98138",
+      "position": [
+        -28.0,
+        32.0,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t61-pm",
+      "partId": "98138",
+      "position": [
+        -28.0,
+        32.0,
+        -20.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t62-p",
+      "partId": "98138",
+      "position": [
+        -52.0,
+        28.8,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t62-pm",
+      "partId": "98138",
+      "position": [
+        -52.0,
+        28.8,
+        -4.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t63-p",
+      "partId": "98138",
+      "position": [
+        -68.0,
+        25.6,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t63-pm",
+      "partId": "98138",
+      "position": [
+        -68.0,
+        25.6,
+        -4.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t64-p",
+      "partId": "98138",
+      "position": [
+        76.0,
+        25.6,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t64-pm",
+      "partId": "98138",
+      "position": [
+        76.0,
+        25.6,
+        -4.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t65-p",
+      "partId": "98138",
+      "position": [
+        -68.0,
+        25.6,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t65-pm",
+      "partId": "98138",
+      "position": [
+        -68.0,
+        25.6,
+        -20.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t66-p",
+      "partId": "98138",
+      "position": [
+        -76.0,
+        41.6,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t66-pm",
+      "partId": "98138",
+      "position": [
+        -76.0,
+        41.6,
+        -4.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t67-p",
+      "partId": "98138",
+      "position": [
+        20.0,
+        25.6,
+        28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t67-pm",
+      "partId": "98138",
+      "position": [
+        20.0,
+        25.6,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t68-p",
+      "partId": "98138",
+      "position": [
+        -76.0,
+        25.6,
+        28.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t68-pm",
+      "partId": "98138",
+      "position": [
+        -76.0,
+        25.6,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t69-p",
+      "partId": "98138",
+      "position": [
+        76.0,
+        25.6,
+        28.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t69-pm",
+      "partId": "98138",
+      "position": [
+        76.0,
+        25.6,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t70-p",
+      "partId": "98138",
+      "position": [
+        60.0,
+        22.4,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t70-pm",
+      "partId": "98138",
+      "position": [
+        60.0,
+        22.4,
+        -4.0
+      ],
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t71-p",
+      "partId": "98138",
+      "position": [
+        -76.0,
+        38.4,
+        12.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t71-pm",
+      "partId": "98138",
+      "position": [
+        -76.0,
+        38.4,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t72-p",
+      "partId": "98138",
+      "position": [
+        -52.0,
+        38.4,
+        28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t72-pm",
+      "partId": "98138",
+      "position": [
+        -52.0,
+        38.4,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t73-p",
+      "partId": "98138",
+      "position": [
+        -12.0,
+        35.2,
+        28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t73-pm",
+      "partId": "98138",
+      "position": [
+        -12.0,
+        35.2,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t74-p",
+      "partId": "98138",
+      "position": [
+        -20.0,
+        25.6,
+        28.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t74-pm",
+      "partId": "98138",
+      "position": [
+        -20.0,
+        25.6,
+        -28.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t75-p",
+      "partId": "98138",
+      "position": [
+        -76.0,
+        41.6,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t75-pm",
+      "partId": "98138",
+      "position": [
+        -76.0,
+        41.6,
+        -20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t76-p",
+      "partId": "3070b",
+      "position": [
+        -68.0,
+        35.2,
+        20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t76-pm",
+      "partId": "3070b",
+      "position": [
+        -68.0,
+        35.2,
+        -20.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t77-p",
+      "partId": "98138",
+      "position": [
+        -68.0,
+        38.4,
+        12.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-skin_fine-t77-pm",
+      "partId": "98138",
+      "position": [
+        -68.0,
+        38.4,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-snot-0-p",
+      "partId": "98138",
+      "position": [
+        84.8,
+        23.2,
+        4.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-snot-0-pm",
+      "partId": "98138",
+      "position": [
+        84.8,
+        23.2,
+        -4.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#e87a5a",
+      "visible": true
+    },
+    {
+      "id": "v3-snot-1-p",
+      "partId": "2412b",
+      "position": [
+        84.8,
+        31.2,
+        0.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        -90.0
+      ],
+      "color": "#1b1f24",
+      "visible": true
+    },
+    {
+      "id": "v3-snot-2-p",
+      "partId": "98138",
+      "position": [
+        -84.8,
+        31.2,
+        12.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        90.0
+      ],
+      "color": "#c91a09",
+      "visible": true
+    },
+    {
+      "id": "v3-snot-2-pm",
+      "partId": "98138",
+      "position": [
+        -84.8,
+        31.2,
+        -12.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        90.0
+      ],
+      "color": "#c91a09",
+      "visible": true
+    },
+    {
+      "id": "v3-snot-3-p",
+      "partId": "98138",
+      "position": [
+        -84.8,
+        23.2,
+        20.0
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        90.0
+      ],
+      "color": "#c91a09",
+      "visible": true
+    },
+    {
+      "id": "v3-snot-3-pm",
+      "partId": "98138",
+      "position": [
+        -84.8,
+        23.2,
+        -20.0
+      ],
+      "rotation": [
+        -180.0,
+        0.0,
+        90.0
+      ],
+      "color": "#c91a09",
+      "visible": true
+    }
+  ],
+  "connections": [
+    {
+      "id": "m-seed-spine-r",
+      "a": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-55-a"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-3-a"
+      }
+    },
+    {
+      "id": "sp-r-sec-0",
+      "a": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-63-a"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "sp-r-sec-1",
+      "a": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-47-a"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-4-a"
+      }
+    },
+    {
+      "id": "sp-r-sec-2",
+      "a": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-39-a"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-5-a"
+      }
+    },
+    {
+      "id": "m-seed-spine-f",
+      "a": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-48-a"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-43-a"
+      }
+    },
+    {
+      "id": "sp-f-sec-0",
+      "a": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-56-a"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-42-a"
+      }
+    },
+    {
+      "id": "sp-f-sec-1",
+      "a": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-40-a"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-44-a"
+      }
+    },
+    {
+      "id": "sp-f-sec-2",
+      "a": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-32-a"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-45-a"
+      }
+    },
+    {
+      "id": "m-seed-bmp-r",
+      "a": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-27-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-8-a"
+      }
+    },
+    {
+      "id": "s-bmp-r-sec-0",
+      "a": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-26-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-0-a"
+      }
+    },
+    {
+      "id": "s-bmp-r-sec-1",
+      "a": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-18-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-1-a"
+      }
+    },
+    {
+      "id": "s-bmp-r-sec-2",
+      "a": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-19-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-9-a"
+      }
+    },
+    {
+      "id": "s-bmp-r-sec-3",
+      "a": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-28-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-16-a"
+      }
+    },
+    {
+      "id": "s-bmp-r-sec-4",
+      "a": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-20-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-17-a"
+      }
+    },
+    {
+      "id": "s-bmp-r-sec-5",
+      "a": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-29-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-24-a"
+      }
+    },
+    {
+      "id": "s-bmp-r-sec-6",
+      "a": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-21-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-25-a"
+      }
+    },
+    {
+      "id": "m-seed-bmp-f",
+      "a": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-27-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-14-a"
+      }
+    },
+    {
+      "id": "s-bmp-f-sec-0",
+      "a": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-26-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-6-a"
+      }
+    },
+    {
+      "id": "s-bmp-f-sec-1",
+      "a": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-18-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-7-a"
+      }
+    },
+    {
+      "id": "s-bmp-f-sec-2",
+      "a": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-19-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-15-a"
+      }
+    },
+    {
+      "id": "s-bmp-f-sec-3",
+      "a": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-28-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-22-a"
+      }
+    },
+    {
+      "id": "s-bmp-f-sec-4",
+      "a": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-20-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-23-a"
+      }
+    },
+    {
+      "id": "s-bmp-f-sec-5",
+      "a": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-29-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-30-a"
+      }
+    },
+    {
+      "id": "s-bmp-f-sec-6",
+      "a": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-21-a"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-31-a"
+      }
+    },
+    {
+      "id": "m-seed-axblk-rear",
+      "a": {
+        "instanceId": "seed-axblk-rear",
+        "portId": "stud-7"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-43-a"
+      }
+    },
+    {
+      "id": "ab-rear-sec-0",
+      "a": {
+        "instanceId": "seed-axblk-rear",
+        "portId": "stud-6"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-42-a"
+      }
+    },
+    {
+      "id": "ab-rear-sec-1",
+      "a": {
+        "instanceId": "seed-axblk-rear",
+        "portId": "stud-8"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-44-a"
+      }
+    },
+    {
+      "id": "ab-rear-sec-2",
+      "a": {
+        "instanceId": "seed-axblk-rear",
+        "portId": "stud-9"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-45-a"
+      }
+    },
+    {
+      "id": "m-seed-axle-rear",
+      "a": {
+        "instanceId": "seed-axle-rear",
+        "portId": "axle-3"
+      },
+      "b": {
+        "instanceId": "seed-axblk-rear",
+        "portId": "bore-2-0"
+      }
+    },
+    {
+      "id": "m-seed-rim-rear-L",
+      "a": {
+        "instanceId": "seed-rim-rear-L",
+        "portId": "ldv-0-b"
+      },
+      "b": {
+        "instanceId": "seed-axle-rear",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "m-seed-tire-rear-L",
+      "a": {
+        "instanceId": "seed-tire-rear-L",
+        "portId": "vg-bead-seat-18976-18977"
+      },
+      "b": {
+        "instanceId": "seed-rim-rear-L",
+        "portId": "vg-bead-seat-18976-18977"
+      }
+    },
+    {
+      "id": "m-seed-rim-rear-R",
+      "a": {
+        "instanceId": "seed-rim-rear-R",
+        "portId": "ldv-0-b"
+      },
+      "b": {
+        "instanceId": "seed-axle-rear",
+        "portId": "axle-7"
+      }
+    },
+    {
+      "id": "m-seed-tire-rear-R",
+      "a": {
+        "instanceId": "seed-tire-rear-R",
+        "portId": "vg-bead-seat-18976-18977"
+      },
+      "b": {
+        "instanceId": "seed-rim-rear-R",
+        "portId": "vg-bead-seat-18976-18977"
+      }
+    },
+    {
+      "id": "m-seed-axblk-front",
+      "a": {
+        "instanceId": "seed-axblk-front",
+        "portId": "stud-7"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-43-a"
+      }
+    },
+    {
+      "id": "ab-front-sec-0",
+      "a": {
+        "instanceId": "seed-axblk-front",
+        "portId": "stud-6"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-42-a"
+      }
+    },
+    {
+      "id": "ab-front-sec-1",
+      "a": {
+        "instanceId": "seed-axblk-front",
+        "portId": "stud-8"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-44-a"
+      }
+    },
+    {
+      "id": "ab-front-sec-2",
+      "a": {
+        "instanceId": "seed-axblk-front",
+        "portId": "stud-9"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-45-a"
+      }
+    },
+    {
+      "id": "m-seed-axle-front",
+      "a": {
+        "instanceId": "seed-axle-front",
+        "portId": "axle-3"
+      },
+      "b": {
+        "instanceId": "seed-axblk-front",
+        "portId": "bore-2-0"
+      }
+    },
+    {
+      "id": "m-seed-rim-front-L",
+      "a": {
+        "instanceId": "seed-rim-front-L",
+        "portId": "ldv-0-b"
+      },
+      "b": {
+        "instanceId": "seed-axle-front",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "m-seed-tire-front-L",
+      "a": {
+        "instanceId": "seed-tire-front-L",
+        "portId": "vg-bead-seat-18976-18977"
+      },
+      "b": {
+        "instanceId": "seed-rim-front-L",
+        "portId": "vg-bead-seat-18976-18977"
+      }
+    },
+    {
+      "id": "m-seed-rim-front-R",
+      "a": {
+        "instanceId": "seed-rim-front-R",
+        "portId": "ldv-0-b"
+      },
+      "b": {
+        "instanceId": "seed-axle-front",
+        "portId": "axle-7"
+      }
+    },
+    {
+      "id": "m-seed-tire-front-R",
+      "a": {
+        "instanceId": "seed-tire-front-R",
+        "portId": "vg-bead-seat-18976-18977"
+      },
+      "b": {
+        "instanceId": "seed-rim-front-R",
+        "portId": "vg-bead-seat-18976-18977"
+      }
+    },
+    {
+      "id": "m-seed-tab-r-L",
+      "a": {
+        "instanceId": "seed-tab-r-L",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "m-seed-tab-r-R",
+      "a": {
+        "instanceId": "seed-tab-r-R",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "seed-spine-r",
+        "portId": "ldv-26-a"
+      }
+    },
+    {
+      "id": "m-seed-tab-f-L",
+      "a": {
+        "instanceId": "seed-tab-f-L",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-5-a"
+      }
+    },
+    {
+      "id": "m-seed-tab-f-R",
+      "a": {
+        "instanceId": "seed-tab-f-R",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-29-a"
+      }
+    },
+    {
+      "id": "m-seed-arch-r-L",
+      "a": {
+        "instanceId": "seed-arch-r-L",
+        "portId": "vs-1f6f0fb26124-e7e48ef4cbb5"
+      },
+      "b": {
+        "instanceId": "seed-tab-r-L",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "m-seed-arch-r-R",
+      "a": {
+        "instanceId": "seed-arch-r-R",
+        "portId": "vs-82f9764baaab-e7e48ef4cbb5"
+      },
+      "b": {
+        "instanceId": "seed-tab-r-R",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "m-seed-arch-f-L",
+      "a": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "vs-82f9764baaab-e7e48ef4cbb5"
+      },
+      "b": {
+        "instanceId": "seed-tab-f-L",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "m-seed-arch-f-R",
+      "a": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "vs-1f6f0fb26124-e7e48ef4cbb5"
+      },
+      "b": {
+        "instanceId": "seed-tab-f-R",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-m0",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-13-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-0-1"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-12-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-0-2"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-11-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-0-3"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-10-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-21-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-1-1"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-20-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec6",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-1-2"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-19-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec7",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-1-3"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-18-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec8",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-29-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec9",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-2-1"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-28-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec10",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-2-2"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-27-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec11",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-2-3"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-26-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec12",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-37-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec13",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-3-1"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-36-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec14",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-3-2"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-35-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t1-sec15",
+      "a": {
+        "instanceId": "v3-beltline-t1-p",
+        "portId": "bottom-3-3"
+      },
+      "b": {
+        "instanceId": "seed-midfloor",
+        "portId": "ldv-34-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t8-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t8-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-tab-r-L",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-beltline-t8-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t8-p",
+        "portId": "bottom-0-3"
+      },
+      "b": {
+        "instanceId": "seed-tab-r-R",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-beltline-t11-m0",
+      "a": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-beltline-t11-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-beltline-t11-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t11-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t11-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t11-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-beltline-t11-mm0",
+      "a": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-beltline-t11m-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-beltline-t11m-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-8"
+      }
+    },
+    {
+      "id": "v3-beltline-t11m-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-9"
+      }
+    },
+    {
+      "id": "v3-beltline-t11m-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-10"
+      }
+    },
+    {
+      "id": "v3-beltline-t11m-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-11"
+      }
+    },
+    {
+      "id": "v3-beltline-t15-m0",
+      "a": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-L",
+        "portId": "ldv-5-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t15-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-beltline-t15-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-beltline-t15-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t15-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t15-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "bottom-6-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t15-sec6",
+      "a": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "bottom-7-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-beltline-t15-mm0",
+      "a": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "bottom-7-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-R",
+        "portId": "ldv-4-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t15m-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-beltline-t15m-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-beltline-t15m-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t15m-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t15m-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t15m-sec6",
+      "a": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t11-pm",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-beltline-t16-m0",
+      "a": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-L",
+        "portId": "ldv-4-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t16-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t8-p",
+        "portId": "stud-15"
+      }
+    },
+    {
+      "id": "v3-beltline-t16-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t8-p",
+        "portId": "stud-11"
+      }
+    },
+    {
+      "id": "v3-beltline-t16-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t8-p",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-beltline-t16-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t8-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t16-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-R",
+        "portId": "ldv-5-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t17-m0",
+      "a": {
+        "instanceId": "v3-beltline-t17-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-10-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t17-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t17-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-9-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t17-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t17-p",
+        "portId": "bottom-0-1"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-17-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t17-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t17-p",
+        "portId": "bottom-1-1"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-18-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t18-m0",
+      "a": {
+        "instanceId": "v3-beltline-t18-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-1-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t18-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t18-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t18-mm0",
+      "a": {
+        "instanceId": "v3-beltline-t18-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-6-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t18m-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t18-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-5-a"
+      }
+    },
+    {
+      "id": "v3-beltline-t24-m0",
+      "a": {
+        "instanceId": "v3-beltline-t24-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-beltline-t24-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t24-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-8"
+      }
+    },
+    {
+      "id": "v3-beltline-t24-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t24-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-9"
+      }
+    },
+    {
+      "id": "v3-beltline-t24-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t24-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-10"
+      }
+    },
+    {
+      "id": "v3-beltline-t24-mm0",
+      "a": {
+        "instanceId": "v3-beltline-t24-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-beltline-t24m-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t24-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t24m-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t24-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t24m-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t24-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t25-m0",
+      "a": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-32-a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t14-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-beltline-t25-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-34-a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-beltline-t25-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-40-a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t14-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t25-sec6",
+      "a": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-42-a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t25-sec8",
+      "a": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-48-a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t14-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t25-sec9",
+      "a": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-50-a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t25-sec11",
+      "a": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-56-a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t14-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t25-sec12",
+      "a": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-58-a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t26-m0",
+      "a": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t26-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t26-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t26-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-beltline-t26-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-beltline-t26-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-beltline-t26-mm0",
+      "a": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-beltline-t26m-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-beltline-t26m-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-beltline-t26m-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t26m-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t26m-sec5",
+      "a": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t27-m0",
+      "a": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t13-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-beltline-t27-sec1",
+      "a": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-12"
+      }
+    },
+    {
+      "id": "v3-beltline-t27-sec2",
+      "a": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "bottom-0-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-8"
+      }
+    },
+    {
+      "id": "v3-beltline-t27-sec3",
+      "a": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "bottom-0-2"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t27-sec4",
+      "a": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "bottom-0-3"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-beltline-t27-sec9",
+      "a": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "bottom-2-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t13-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-beltline-t27-sec10",
+      "a": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "bottom-2-2"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t13-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-beltline-t27-sec11",
+      "a": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "bottom-2-3"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t13-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-snot_hosts-t28-m0",
+      "a": {
+        "instanceId": "v3-snot_hosts-t28-p",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-8"
+      }
+    },
+    {
+      "id": "v3-snot_hosts-t28-sec1",
+      "a": {
+        "instanceId": "v3-snot_hosts-t28-p",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-snot_hosts-t29-m0",
+      "a": {
+        "instanceId": "v3-snot_hosts-t29-p",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-0-a"
+      }
+    },
+    {
+      "id": "v3-snot_hosts-t29-mm0",
+      "a": {
+        "instanceId": "v3-snot_hosts-t29-pm",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-24-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-m0",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-1-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-sec1",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "bottom-0-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-9-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-sec2",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-sec3",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "bottom-1-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-10-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-sec4",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-3-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-sec5",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "bottom-2-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-11-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-sec6",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-4-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-sec7",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "bottom-3-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-12-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32-mm0",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "bottom-0-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-25-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32m-sec1",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-17-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32m-sec2",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-18-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32m-sec3",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "bottom-1-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-26-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32m-sec4",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-19-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32m-sec5",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "bottom-2-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-27-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32m-sec6",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-20-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t32m-sec7",
+      "a": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "bottom-3-1"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t25-p",
+        "portId": "ldv-28-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t33-m0",
+      "a": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t33-sec1",
+      "a": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-L",
+        "portId": "ldv-1-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t33-sec2",
+      "a": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-L",
+        "portId": "ldv-0-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t33-mm0",
+      "a": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t33m-sec2",
+      "a": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-R",
+        "portId": "ldv-1-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t33m-sec3",
+      "a": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-R",
+        "portId": "ldv-0-a"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t35-m0",
+      "a": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t35-sec1",
+      "a": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t35-sec2",
+      "a": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t35-sec3",
+      "a": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t35-mm0",
+      "a": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t35m-sec2",
+      "a": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t35m-sec3",
+      "a": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t35m-sec4",
+      "a": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t37-m0",
+      "a": {
+        "instanceId": "v3-rear_struct-t37-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t14-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t37-sec1",
+      "a": {
+        "instanceId": "v3-rear_struct-t37-p",
+        "portId": "stud-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-p",
+        "portId": "shadow-040283543a88"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t37-mm0",
+      "a": {
+        "instanceId": "v3-rear_struct-t37-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t14-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-rear_struct-t37m-sec1",
+      "a": {
+        "instanceId": "v3-rear_struct-t37-pm",
+        "portId": "stud-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-pm",
+        "portId": "shadow-517f017d45f0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t38-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t38-p",
+        "portId": "shadow-75c8b476313e"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-13"
+      }
+    },
+    {
+      "id": "v3-skin_large-t38-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t38-p",
+        "portId": "shadow-2ad533e4f10a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-15"
+      }
+    },
+    {
+      "id": "v3-skin_large-t38-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t38-pm",
+        "portId": "shadow-75c8b476313e"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t38m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t38-pm",
+        "portId": "shadow-2ad533e4f10a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t39-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t39-p",
+        "portId": "shadow-75c8b476313e"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-9"
+      }
+    },
+    {
+      "id": "v3-skin_large-t39-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t39-p",
+        "portId": "shadow-2ad533e4f10a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-11"
+      }
+    },
+    {
+      "id": "v3-skin_large-t39-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t39-pm",
+        "portId": "shadow-75c8b476313e"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_large-t39m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t39-pm",
+        "portId": "shadow-2ad533e4f10a"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t40-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t40-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t40-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t40-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40-sec4",
+      "a": {
+        "instanceId": "v3-skin_large-t40-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t40-pm",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t40-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40m-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t40-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40m-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t40-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t40m-sec4",
+      "a": {
+        "instanceId": "v3-skin_large-t40-pm",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t41-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t41-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t41-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t41-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41-sec4",
+      "a": {
+        "instanceId": "v3-skin_large-t41-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t41-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t41-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41m-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t41-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41m-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t41-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t41m-sec4",
+      "a": {
+        "instanceId": "v3-skin_large-t41-pm",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t42-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t42-p",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t28-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t42-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t42-p",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t28-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t43-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t43-p",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "ldv-3-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t43-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t43-p",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "ldv-1-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t43-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t43-pm",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t43m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t43-pm",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "ldv-0-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t44-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t44-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t44-p",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t44-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44-sec4",
+      "a": {
+        "instanceId": "v3-skin_large-t44-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44-sec5",
+      "a": {
+        "instanceId": "v3-skin_large-t44-p",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t44-pm",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t44-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44m-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t44-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44m-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t44-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44m-sec4",
+      "a": {
+        "instanceId": "v3-skin_large-t44-pm",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t44m-sec5",
+      "a": {
+        "instanceId": "v3-skin_large-t44-pm",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t26-pm",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-skin_large-t45-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t45-p",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-10"
+      }
+    },
+    {
+      "id": "v3-skin_large-t45-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t45-p",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-skin_large-t46-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t46-p",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-9"
+      }
+    },
+    {
+      "id": "v3-skin_large-t46-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t46-p",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_large-t47-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t47-p",
+        "portId": "shadow-cb5dd55cf0a7"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-11"
+      }
+    },
+    {
+      "id": "v3-skin_large-t47-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t47-p",
+        "portId": "shadow-3be2f23b3854"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-15"
+      }
+    },
+    {
+      "id": "v3-skin_large-t47-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t47-pm",
+        "portId": "shadow-3be2f23b3854"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-skin_large-t47m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t47-pm",
+        "portId": "shadow-cb5dd55cf0a7"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t21-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t48-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t48-p",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t48-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t48-p",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "ldv-0-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t48-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t48-pm",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "ldv-3-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t48m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t48-pm",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "ldv-1-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t49-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t49-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-14"
+      }
+    },
+    {
+      "id": "v3-skin_large-t49-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t49-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-13"
+      }
+    },
+    {
+      "id": "v3-skin_large-t49-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t49-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t49m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t49-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t50-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t50-p",
+        "portId": "shadow-75c8b476313e"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t13-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t50-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t50-p",
+        "portId": "shadow-2ad533e4f10a"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "ldv-7-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t50-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t50-pm",
+        "portId": "shadow-75c8b476313e"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t13-p",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-skin_large-t50m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t50-pm",
+        "portId": "shadow-2ad533e4f10a"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "ldv-6-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t51-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t51-p",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-L",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t51-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t51-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-R",
+        "portId": "ldv-3-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t52-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t52-p",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-skin_large-t52-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t52-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-skin_large-t52-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t52-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_large-t52-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t52-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t52m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t52-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t52m-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t52-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t53-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t53-p",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t24-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t53-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t53-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "ldv-6-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t53-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t53-p",
+        "portId": "bottom-3-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t24-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_large-t53-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t53-p",
+        "portId": "bottom-4-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t24-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t53-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t53-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t24-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t53m-sec1",
+      "a": {
+        "instanceId": "v3-skin_large-t53-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t24-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-skin_large-t53m-sec2",
+      "a": {
+        "instanceId": "v3-skin_large-t53-pm",
+        "portId": "bottom-2-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t24-pm",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_large-t53m-sec3",
+      "a": {
+        "instanceId": "v3-skin_large-t53-pm",
+        "portId": "bottom-5-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "ldv-7-a"
+      }
+    },
+    {
+      "id": "v3-skin_large-t54-m0",
+      "a": {
+        "instanceId": "v3-skin_large-t54-p",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t13-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_large-t54-mm0",
+      "a": {
+        "instanceId": "v3-skin_large-t54-pm",
+        "portId": "bottom-1-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t13-p",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t55-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t55-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-12"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t55-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t55-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t27-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t56-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t56-p",
+        "portId": "shadow-4e670d930fdd"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "ldv-4-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t56-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t56-pm",
+        "portId": "shadow-4e670d930fdd"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "ldv-5-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t57-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t57-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t57-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t57-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t58-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t58-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t58-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t58-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t16-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t59-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t59-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-L",
+        "portId": "ldv-5-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t59-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t59-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-f-R",
+        "portId": "ldv-4-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t60-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t60-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t60-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t60-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-5-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t61-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t61-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t61-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t61-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t15-pm",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t62-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t62-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t8-p",
+        "portId": "stud-10"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t62-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t62-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t8-p",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t63-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t63-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-3-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t63-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t63-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-4-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t64-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t64-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-3-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t64-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t64-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-4-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t65-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t65-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-1-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t65-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t65-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-6-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t66-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t66-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t66-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t66-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t35-pm",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t67-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t67-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-6"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t67-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t67-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t68-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t68-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-8-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t68-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t68-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-r",
+        "portId": "ldv-15-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t69-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t69-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-0-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t69-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t69-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-bmp-f",
+        "portId": "ldv-7-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t70-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t70-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-13-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t70-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t70-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-spine-f",
+        "portId": "ldv-21-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t71-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t71-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t71-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t71-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t72-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t72-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-L",
+        "portId": "ldv-3-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t72-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t72-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "seed-arch-r-R",
+        "portId": "ldv-2-a"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t73-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t73-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t24-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t73-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t73-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t24-pm",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t74-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t74-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-p",
+        "portId": "stud-11"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t74-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t74-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-beltline-t2-pm",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t75-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t75-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-p",
+        "portId": "stud-0"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t75-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t75-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t33-pm",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t76-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t76-p",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t37-p",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t76-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t76-pm",
+        "portId": "bottom-0-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t37-pm",
+        "portId": "stud-1"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t77-m0",
+      "a": {
+        "instanceId": "v3-skin_fine-t77-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-p",
+        "portId": "stud-7"
+      }
+    },
+    {
+      "id": "v3-skin_fine-t77-mm0",
+      "a": {
+        "instanceId": "v3-skin_fine-t77-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-rear_struct-t32-pm",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-snot-0-m0",
+      "a": {
+        "instanceId": "v3-snot-0-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t28-p",
+        "portId": "stud-4"
+      }
+    },
+    {
+      "id": "v3-snot-0-mm0",
+      "a": {
+        "instanceId": "v3-snot-0-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t28-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-snot-1-m0",
+      "a": {
+        "instanceId": "v3-snot-1-p",
+        "portId": "shadow-517f017d45f0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t28-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-snot-1-sec1",
+      "a": {
+        "instanceId": "v3-snot-1-p",
+        "portId": "shadow-040283543a88"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t28-p",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-snot-2-m0",
+      "a": {
+        "instanceId": "v3-snot-2-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-p",
+        "portId": "stud-3"
+      }
+    },
+    {
+      "id": "v3-snot-2-mm0",
+      "a": {
+        "instanceId": "v3-snot-2-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-pm",
+        "portId": "stud-2"
+      }
+    },
+    {
+      "id": "v3-snot-3-m0",
+      "a": {
+        "instanceId": "v3-snot-3-p",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-p",
+        "portId": "stud-5"
+      }
+    },
+    {
+      "id": "v3-snot-3-mm0",
+      "a": {
+        "instanceId": "v3-snot-3-pm",
+        "portId": "clutch-0"
+      },
+      "b": {
+        "instanceId": "v3-snot_hosts-t29-pm",
+        "portId": "stud-4"
+      }
+    }
+  ],
+  "customParts": [],
+  "grid": true,
+  "gridSize": 8
+}
