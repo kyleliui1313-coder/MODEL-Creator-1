@@ -168,9 +168,10 @@ class V3StepRankingDataset(Dataset):
         npz_data: Dict[str, np.ndarray],
         vocab: List[str],
         is_val: int,
-        max_hist_len: int = 48,
+        max_hist_len: int = 80,
         n_neg: int = 16,
         seed: int = 42,
+        prefix_noise_prob: float = 0.30,
     ) -> None:
         from brickgpt.grid_dataset import CUBE_ROTS
 
@@ -179,6 +180,7 @@ class V3StepRankingDataset(Dataset):
         self.max_hist_len = max_hist_len
         self.n_neg = n_neg
         self.is_val = is_val
+        self.prefix_noise_prob = 0.0 if is_val else prefix_noise_prob
         self.rng = np.random.default_rng(seed + (999 if is_val else 0))
 
         self.geom_table = npz_data["geom_table"]
@@ -194,6 +196,14 @@ class V3StepRankingDataset(Dataset):
         self.upright_rots = [ri for ri in range(24) if CUBE_ROTS[ri][1, 1] > 0.9]
         self.sideways_rots = [ri for ri in range(24) if abs(CUBE_ROTS[ri][1, 1]) < 0.25]
         self.studless_pidxs = [i for i in range(2, self.V) if vocab[i] in SMOOTH_SKIN_PARTS]
+        self.curved_slope_pidxs = [
+            i for i in range(2, self.V)
+            if vocab[i] in ("11477", "15068", "93606", "50950", "93273", "85984", "54200", "3040b", "3039")
+        ]
+        self.flat_tile_pidxs = {
+            i for i in range(2, self.V)
+            if vocab[i] in ("3068b", "3069b", "3070b", "2431", "6636", "63864", "4162", "2412b")
+        }
         self.struct_pidxs = [i for i in range(2, self.V) if vocab[i] not in SMOOTH_SKIN_PARTS]
 
         # Precompute per-sequence live top_h & side_w checkpoints + step index list!
@@ -254,13 +264,16 @@ class V3StepRankingDataset(Dataset):
             np_, nr_, ny_, nx_, nz_, nph_, nmir_ = p, r, iy, ix, iz, ph, mir
             kind = j % 8
             if kind == 0:
-                # Wrong height (+1 to +3 plates -> thick-lump hard negative!)
-                dy = int(rng.choice([-2, -1, 1, 2, 3]))
+                # Wrong height (+1 to +3 plates -> thick-lump hard negative, strongly biased upward!)
+                dy = int(rng.choice([-1, 1, 1, 2, 2, 3]))
                 ny_ = max(1, min(GRID_Y_SIZE - 1, iy + dy))
             elif kind == 1:
-                # Early studless curved slope/tile during structural phase (camel-hump hard negative!)
+                # Early studless slope during structural phase OR shingle-curved-slope on flat tile roof/hood!
                 if ph == 1 and self.studless_pidxs:
                     np_ = int(rng.choice(self.studless_pidxs))
+                elif ph == 3 and p in self.flat_tile_pidxs and self.curved_slope_pidxs:
+                    np_ = int(rng.choice(self.curved_slope_pidxs))
+                    ny_ = max(1, min(GRID_Y_SIZE - 1, iy + int(rng.choice([0, 1]))))
                 else:
                     np_ = int(rng.integers(2, self.V))
             elif kind == 2:
@@ -323,9 +336,35 @@ class V3StepRankingDataset(Dataset):
         hist_slice = toks[max(0, t - H) : t]
         hist_toks = np.zeros((H, 7), dtype=np.int64)
         hist_pad = np.ones((H,), dtype=bool)
-        if len(hist_slice) > 0:
-            hist_toks[: len(hist_slice)] = hist_slice
-            hist_pad[: len(hist_slice)] = False
+        hlen = len(hist_slice)
+        if hlen > 0:
+            hist_toks[:hlen] = hist_slice
+            hist_pad[:hlen] = False
+
+        # Long-horizon anti-drift training: 5%-8% prefix token perturbation + slight surface residual jitter
+        if self.prefix_noise_prob > 0.0 and hlen >= 6 and float(self.rng.random()) < self.prefix_noise_prob:
+            n_corrupt = max(1, int(round(hlen * float(self.rng.uniform(0.05, 0.08)))))
+            corrupt_pos = self.rng.choice(hlen, size=min(n_corrupt, hlen), replace=False)
+            for cp in corrupt_pos:
+                mode = int(self.rng.integers(0, 3))
+                if mode == 0:
+                    # Drop/mask a past token to simulate missing/alternative step in long rollout
+                    hist_pad[cp] = True
+                elif mode == 1:
+                    # Slight spatial jitter (±1 stud / ±1 plate) on a past step
+                    hist_toks[cp, 2] = max(0, min(GRID_Y_SIZE - 1, int(hist_toks[cp, 2]) + int(self.rng.choice([-1, 1]))))
+                    hist_toks[cp, 3] = max(0, min(GRID_X_SIZE - 1, int(hist_toks[cp, 3]) + int(self.rng.choice([-1, 0, 1]))))
+                    hist_toks[cp, 4] = max(0, min(GRID_Z_SIZE - 1, int(hist_toks[cp, 4]) + int(self.rng.choice([-1, 0, 1]))))
+                else:
+                    # Swap to another part ID in history while keeping pose
+                    hist_toks[cp, 0] = int(self.rng.integers(2, self.V))
+            # Mild live-surface noise so ranker tolerates minor prefix height/width drift
+            cur_th_n = np.clip(cur_th + self.rng.normal(0.0, 0.012, size=cur_th.shape).astype(np.float32), 0.0, 1.0)
+            cur_sw_n = np.clip(cur_sw + self.rng.normal(0.0, 0.012, size=cur_sw.shape).astype(np.float32), 0.0, 1.0)
+            mv_ctx = np.stack(
+                [cur_th_n, tgt_th, tgt_th - cur_th_n, cur_sw_n, tgt_sw, tgt_sw - cur_sw_n],
+                axis=0,
+            ).astype(np.float32)
 
         pos_tok = toks[t].astype(np.int64)
         negs = self._make_hard_negatives(pos_tok, seq_k, t, L)
@@ -380,21 +419,29 @@ def train_v3(epochs: int = 20, batch_size: int = 32, lr: float = 3e-4) -> None:
     va_front = torch.from_numpy(npz_data["car_front_d"][is_val_car]).to(device)
     va_rear = torch.from_numpy(npz_data["car_rear_d"][is_val_car]).to(device)
 
-    # 1. Stage A: Train Level-1 Multi-View 3.2 mm Surface Planner (~200 quick steps, ~3s on GPU!)
+    # 1. Stage A: Train Level-1 Multi-View 3.2 mm CVAE Surface Planner (sharp diverse styles per seed!)
     opt_p = torch.optim.AdamW(model.planner.parameters(), lr=1.5e-3, weight_decay=1e-4)
-    sched_p = torch.optim.lr_scheduler.CosineAnnealingLR(opt_p, T_max=280)
+    n_steps_p = 720
+    sched_p = torch.optim.lr_scheduler.CosineAnnealingLR(opt_p, T_max=n_steps_p)
     model.planner.train()
-    for step_p in range(280):
-        # Small spec jitter for smooth interpolation across unseen styles
-        jitter = torch.randn_like(tr_specs) * 0.015
-        p_top, p_side, p_fr, p_rr, p_bp3 = model.planner(tr_specs + jitter)
-        loss_p = (
-            2.0 * F.l1_loss(p_top, tr_top)
-            + 2.0 * F.l1_loss(p_side, tr_side)
+    for step_p in range(n_steps_p):
+        jitter = torch.randn_like(tr_specs) * 0.012
+        mu, logvar = model.planner.encode_style(tr_top, tr_side, tr_specs)
+        std = torch.exp(0.5 * logvar)
+        z = mu + torch.randn_like(std) * std
+        p_top, p_side, p_fr, p_rr, p_bp3 = model.planner(tr_specs + jitter, style_z=z)
+        rec_loss = (
+            2.2 * F.l1_loss(p_top, tr_top)
+            + 2.2 * F.l1_loss(p_side, tr_side)
             + 1.0 * F.l1_loss(p_fr, tr_front)
             + 1.0 * F.l1_loss(p_rr, tr_rear)
             + 0.4 * F.binary_cross_entropy_with_logits(p_bp3, tr_bp3)
         )
+        # Free-bits KL regularization keeps all 12 style dims active & smooth without collapsing to mean car!
+        kl_per_dim = -0.5 * (1.0 + logvar - mu.pow(2) - logvar.exp())  # (B, style_dim)
+        kl_loss = torch.clamp(kl_per_dim.mean(dim=0), min=0.12).sum()
+        beta = 0.004 * min(1.0, step_p / 140.0)
+        loss_p = rec_loss + beta * kl_loss
         opt_p.zero_grad(set_to_none=True)
         loss_p.backward()
         opt_p.step()
@@ -402,15 +449,36 @@ def train_v3(epochs: int = 20, batch_size: int = 32, lr: float = 3e-4) -> None:
 
     model.planner.eval()
     with torch.no_grad():
-        vp_top, vp_side, _, _, _ = model.planner(va_specs)
-        val_top_mae_mm = float(torch.mean(torch.abs(vp_top - va_top)).item() * 80.0)
-        val_side_mae_mm = float(torch.mean(torch.abs(vp_side - va_side)).item() * 48.0)
+        # Held-out prior (z=0) & posterior (z=mu) surface accuracy + inter-seed diversity!
+        vp_top0, vp_side0, _, _, _ = model.planner(va_specs)
+        val_top_mae_mm = float(torch.mean(torch.abs(vp_top0 - va_top)).item() * 80.0)
+        val_side_mae_mm = float(torch.mean(torch.abs(vp_side0 - va_side)).item() * 48.0)
+
+        va_mu, _ = model.planner.encode_style(va_top, va_side, va_specs)
+        vp_top_r, vp_side_r, _, _, _ = model.planner(va_specs, style_z=va_mu)
+        rec_top_mae_mm = float(torch.mean(torch.abs(vp_top_r - va_top)).item() * 80.0)
+        rec_side_mae_mm = float(torch.mean(torch.abs(vp_side_r - va_side)).item() * 48.0)
+
+        # Save all 46 training cars' learned style latent bank for crisp multi-seed sampling!
+        tr_mu, _ = model.planner.encode_style(tr_top, tr_side, tr_specs)
+        style_bank_mu = tr_mu.cpu().numpy().astype(np.float32)
+        style_bank_specs = tr_specs.cpu().numpy().astype(np.float32)
+
+        # Measure real pairwise silhouette diversity across 6 sampled seeds for identical GT spec!
+        probe_spec = tr_specs[0:1].expand(6, -1)
+        gen = torch.Generator(device=device).manual_seed(777)
+        probe_z = torch.randn((6, cfg.style_dim), generator=gen, device=device) * 1.1
+        st_top, st_side, _, _, _ = model.planner(probe_spec, style_z=probe_z)
+        div_top_mm = float(torch.mean(torch.abs(st_top[:, None] - st_top[None, :])).item() * 80.0)
+        div_side_mm = float(torch.mean(torch.abs(st_side[:, None] - st_side[None, :])).item() * 48.0)
 
     print(
-        f"[V3 Train] total={n_tot/1e6:.2f}M (Planner={n1/1e6:.2f}M + Ranker={n2/1e6:.2f}M) | device={device} | vocab={len(vocab)}"
+        f"[V3.1 CVAE Train] total={n_tot/1e6:.2f}M (Planner={n1/1e6:.2f}M + Ranker={n2/1e6:.2f}M) | device={device} | vocab={len(vocab)}"
     )
     print(
-        f"  [Level-1 Multi-View Planner Done] held-out 5-car val_top_MAE={val_top_mae_mm:.2f} mm | val_side_MAE={val_side_mae_mm:.2f} mm"
+        f"  [Level-1 CVAE Planner Done] prior val_top_MAE={val_top_mae_mm:.2f} mm / val_side_MAE={val_side_mae_mm:.2f} mm | "
+        f"recon_top_MAE={rec_top_mae_mm:.2f} mm / recon_side_MAE={rec_side_mae_mm:.2f} mm | "
+        f"multi-seed diversity: top={div_top_mm:.2f} mm, side={div_side_mm:.2f} mm"
     )
 
     # 2. Stage B: Train Level-2 Live-State Candidate Ranker (InfoNCE L_rank + Value Head)
@@ -419,10 +487,10 @@ def train_v3(epochs: int = 20, batch_size: int = 32, lr: float = 3e-4) -> None:
     # Sample 10,240 steps/epoch uniformly across all 368 augmented sequences for snappy GTX 1060 3GB epochs!
     from torch.utils.data import RandomSampler
 
-    sampler = RandomSampler(train_ds, replacement=False, num_samples=min(10240, len(train_ds)))
+    sampler = RandomSampler(train_ds, replacement=False, num_samples=min(18432, len(train_ds)))
     train_loader = DataLoader(train_ds, batch_size=batch_size, sampler=sampler, num_workers=0, drop_last=True)
     val_loader = DataLoader(val_ds, batch_size=batch_size, shuffle=False, num_workers=0)
-    print(f"  [Level-2 Dataset] total_train_steps={len(train_ds)} ({min(10240, len(train_ds))}/ep), val_steps={len(val_ds)} (11-way ranking)", flush=True)
+    print(f"  [Level-2 Dataset] total_train_steps={len(train_ds)} ({min(18432, len(train_ds))}/ep), val_steps={len(val_ds)} (11-way ranking, max_hist={cfg.max_hist_len})", flush=True)
 
     opt_r = torch.optim.AdamW(model.ranker.parameters(), lr=lr, weight_decay=1e-2)
     sched_r = torch.optim.lr_scheduler.CosineAnnealingLR(opt_r, T_max=epochs)
@@ -507,13 +575,20 @@ def train_v3(epochs: int = 20, batch_size: int = 32, lr: float = 3e-4) -> None:
     CKPT_OUT.parent.mkdir(parents=True, exist_ok=True)
     torch.save(
         {
+            "version": "1.1.0",
             "config": cfg.to_dict(),
             "vocab": vocab,
             "geom_table": npz_data["geom_table"],
+            "style_bank_mu": style_bank_mu,
+            "style_bank_specs": style_bank_specs,
             "state_dict": model.state_dict(),
             "val_top1_rank": best_val_top1,
             "val_top_mae_mm": val_top_mae_mm,
             "val_side_mae_mm": val_side_mae_mm,
+            "recon_top_mae_mm": rec_top_mae_mm,
+            "recon_side_mae_mm": rec_side_mae_mm,
+            "div_top_mm": div_top_mm,
+            "div_side_mm": div_side_mm,
         },
         CKPT_OUT,
     )

@@ -80,8 +80,8 @@ from .train import CKPT_OUT, compute_cand_geom_features, update_mv_maps_inplace
 MODEL_CREATOR_ROOT = Path(__file__).resolve().parents[2]
 OUT_DIR = MODEL_CREATOR_ROOT / "data" / "v3_generated"
 
-LONGITUDINAL_CURVED = {"11477", "15068", "93606", "50950", "93273", "54200", "85984", "3040b", "3039"}
-SMOOTH_TILES = {"3069b", "3068b", "3070b", "2431", "6636", "63864", "4162", "2412b", "98138", "3068bp81", "3068bp87"}
+LONGITUDINAL_CURVED = {"11477", "15068", "93606", "50950", "93273", "54200", "85984", "3040b", "3039", "44126"}
+SMOOTH_TILES = {"3069b", "3068b", "3070b", "2431", "6636", "63864", "4162", "2412b", "98138", "3068bp81", "3068bp87", "4150p01"}
 FLAT_PLATES = {"3020", "3021", "3022", "3023b", "3024", "3031", "3032", "3034", "3035", "3036", "3460", "3623", "3666", "3710", "3795", "3832", "3958", "4477", "2445", "3030"}
 SIDEWAYS_FLAGS = np.array([1.0 if abs(float(R[1, 1])) < 0.25 else 0.0 for R in CUBE_ROTS], dtype=np.float32)
 
@@ -161,11 +161,11 @@ def _v3_role_color(
         return "#f2f4f7"
     if pid == "2412b":
         return "#2a2f38"
-    # Lower side skirt racing stripe accent
+    # Lower side skirt stealth trim
     if phase_id == 1 and y <= 14.5 and abs(z) >= 18.0:
-        return accent_hex
+        return "#1b1f24"
     # High rear wing blade in stealth black
-    if x <= -car_half_x + 28.0 and y >= 42.0:
+    if x <= -car_half_x + 28.0 and y >= 40.0:
         return "#1b1f24"
     return primary_hex
 
@@ -222,6 +222,10 @@ def _enumerate_v3_upright_moves(
     cockpit_x_range: Tuple[float, float],
     cockpit_half_z: float,
     cockpit_y_range: Tuple[float, float],
+    canopy_box: Optional[Tuple[np.ndarray, np.ndarray]] = None,
+    canopy_is_bubble: bool = False,
+    open_top: bool = False,
+    beltline_y: float = 25.6,
     snot_host_mode: bool = False,
     canopy_only: bool = False,
     max_candidates: int = 80,
@@ -272,8 +276,8 @@ def _enumerate_v3_upright_moves(
         anchor_studs.sort(key=lambda item: (-max(abs(item[2][0]) - (car_half_x - 24.0), abs(item[2][2]) - (car_half_z - 12.0)), round(item[2][1], 1)))
         max_anchors = 48
     elif phase_id == 3:
-        anchor_studs.sort(key=lambda item: (-round(item[2][1], 1), abs(item[2][2]), item[2][0]))
-        max_anchors = 64
+        anchor_studs.sort(key=lambda item: (-item[2][0], -round(item[2][1], 1), abs(item[2][2])))
+        max_anchors = 128
     else:
         anchor_studs.sort(key=lambda item: (round(item[2][1], 1), -abs(item[2][2]), -abs(item[2][0])))
         max_anchors = 44
@@ -327,10 +331,8 @@ def _enumerate_v3_upright_moves(
                     if is_canopy:
                         if abs(p_s[2]) > 1.5:
                             continue
-                        # Exact canonical forward-sloping orientation from Cars50 + GT8!
-                        if pid in ("41751", "62360", "4176", "3823") and R_s[0, 2] < 0.90:
-                            continue
-                        if pid == "92583" and R_s[0, 2] > -0.90:
+                        # All 6 LDraw front windshields (41751/62360/4176/3823/92583/2437) slope forward (+X) at R_s[0,2] >= 0.90!
+                        if R_s[0, 2] < 0.90:
                             continue
                         min_cx = -34.0 if pid == "41751" else -16.0
                         if not (min_cx <= p_s[0] <= wheel_x_abs - 8.0):
@@ -389,6 +391,52 @@ def _enumerate_v3_upright_moves(
                         ext_z = obb.aabb_max[2] - obb.aabb_min[2]
                         if abs(ext_x - ext_z) > 2.0 and ext_z > ext_x:
                             continue
+                        if obb.aabb_min[1] >= beltline_y + 11.0 and abs(0.5 * (obb.aabb_min[0] + obb.aabb_max[0])) < wheel_x_abs - 10.0:
+                            continue
+
+                    # Pre-canopy front hood & nose structural sub-deck discipline
+                    if not is_canopy and not is_seat and canopy_box is None:
+                        cx_mid = 0.5 * (obb.aabb_min[0] + obb.aabb_max[0])
+                        cz_mid = 0.5 * (obb.aabb_min[2] + obb.aabb_max[2])
+                        if cx_mid >= 56.0 and obb.aabb_max[1] > (29.5 if snot_host_mode else 25.8):
+                            continue
+                        if cx_mid >= 28.0 and abs(cz_mid) <= 22.0:
+                            sub_deck_cap = (29.5 if snot_host_mode else 26.0) - 0.06 * max(0.0, cx_mid - 28.0)
+                            if obb.aabb_max[1] > sub_deck_cap:
+                                continue
+                        if cx_mid < 4.0 and obb.aabb_max[1] > beltline_y - 2.0:
+                            continue
+
+                    # HARD Forward Windshield Sightline Cone (with 6.4mm smooth-skinning headroom!)
+                    if not is_canopy and not is_seat and canopy_box is not None:
+                        c_lo, c_hi = canopy_box
+                        cx_mid = 0.5 * (obb.aabb_min[0] + obb.aabb_max[0])
+                        cz_mid = 0.5 * (obb.aabb_min[2] + obb.aabb_max[2])
+                        overlaps_z = obb.aabb_min[2] < c_hi[2] + 1.5 and obb.aabb_max[2] > c_lo[2] - 1.5
+                        is_roof_behind = phase_id == 2 and obb.aabb_min[1] >= c_hi[1] - 2.0 and obb.aabb_max[0] <= c_lo[0] + 10.0
+                        min_clear = 11.2 if (float(c_hi[1]) - float(c_lo[1])) >= 16.0 else 8.4
+                        glass_base_cap = min(float(c_lo[1]) + 7.2, float(c_hi[1]) - min_clear)
+                        if cx_mid >= 56.0 and obb.aabb_max[1] > min(31.5, float(c_hi[1]) - min_clear):
+                            continue
+                        if obb.aabb_max[0] > c_lo[0] + 2.0 and overlaps_z and not is_roof_behind:
+                            dx_fwd = max(0.0, cx_mid - float(c_hi[0]))
+                            sightline_max_y = max(chassis_y_mm + 16.0, glass_base_cap - 0.08 * dx_fwd)
+                            if obb.aabb_max[1] > sightline_max_y:
+                                continue
+                        if (
+                            canopy_is_bubble
+                            and obb.aabb_max[0] > c_lo[0] + 2.0 and obb.aabb_min[0] < c_hi[0] - 2.0
+                            and overlaps_z
+                            and obb.aabb_max[1] > c_lo[1] + 2.0
+                        ):
+                            continue
+                        if (
+                            open_top
+                            and c_lo[0] - 26.0 <= cx_mid <= c_hi[0] + 2.0
+                            and abs(cz_mid) <= cockpit_half_z + 1.5
+                            and obb.aabb_max[1] > cockpit_y_range[0] + 2.0
+                        ):
+                            continue
 
                     # Hollow cockpit interior guard (seats & bridging roof/canopy allowed!)
                     if not is_canopy and not is_seat and phase_id != 2:
@@ -398,7 +446,7 @@ def _enumerate_v3_upright_moves(
                         if (
                             cockpit_x_range[0] <= cx_mid <= cockpit_x_range[1]
                             and abs(cz_mid) < cockpit_half_z - 1.0
-                            and cockpit_y_range[0] <= cy_mid <= cockpit_y_range[1]
+                            and cockpit_y_range[0] <= cy_mid <= (beltline_y + 32.0 if open_top else cockpit_y_range[1])
                         ):
                             continue
 
@@ -885,6 +933,8 @@ def generate_v3_car(
     open_top: bool = False,
     sample_temp: float = 0.0,
     seed: int = 42,
+    style_bank_mu: Optional[np.ndarray] = None,
+    style_bank_specs: Optional[np.ndarray] = None,
     tcs_worker: Optional[PersistentTCSWorker] = None,
     use_tcs_l2: bool = True,
 ) -> V3GenResult:
@@ -928,9 +978,31 @@ def generate_v3_car(
             dtype=np.float32,
         )
     spec_t = torch.from_numpy(spec_vec.astype(np.float32)).unsqueeze(0).to(device)
+    style_dim = int(getattr(model.cfg, "style_dim", 12))
+    if style_bank_mu is not None and style_bank_specs is not None and len(style_bank_mu) >= 2:
+        want_8w = spec_vec[0] >= 0.82
+        want_open = spec_vec[6] > 0.5
+        pool = [
+            idx for idx in range(len(style_bank_specs))
+            if (style_bank_specs[idx, 0] >= 0.82) == want_8w
+            and abs(float(style_bank_specs[idx, 3]) - float(spec_vec[3])) <= 0.14
+            and float(style_bank_specs[idx, 0]) <= 0.98
+            and (True if want_open else style_bank_specs[idx, 6] <= 0.5)
+        ]
+        if len(pool) < 3:
+            pool = list(range(len(style_bank_mu)))
+        ia = int(pool[int(rng.integers(0, len(pool)))])
+        ib = int(pool[int(rng.integers(0, len(pool)))])
+        if len(pool) > 1 and ib == ia:
+            ib = int(pool[(pool.index(ia) + 1) % len(pool)])
+        alpha = float(rng.uniform(0.25, 0.75))
+        z_np = (alpha * style_bank_mu[ia] + (1.0 - alpha) * style_bank_mu[ib] + 0.45 * rng.normal(0.0, 1.0, size=(style_dim,))).astype(np.float32)
+    else:
+        z_np = rng.normal(0.0, 0.9, size=(style_dim,)).astype(np.float32)
+    z_t = torch.from_numpy(z_np).unsqueeze(0).to(device)
 
-    # 1. LEVEL-1: Predict exact 3.2 mm Multi-View Surface Targets!
-    tgt_top_h, tgt_side_w, tgt_front_d, tgt_rear_d, _ = model.planner.predict_surfaces(spec_t)
+    # 1. LEVEL-1 CVAE: Predict crisp, seed-diverse 3.2 mm Multi-View Surface Targets!
+    tgt_top_h, tgt_side_w, tgt_front_d, tgt_rear_d, _ = model.planner.predict_surfaces(spec_t, style_z=z_t)
 
     # Initialize live partial 3.2 mm multi-view maps + history from chassis seed
     cur_top_h = np.zeros((MV_NX, MV_NZ), dtype=np.float32)
@@ -953,7 +1025,7 @@ def generate_v3_car(
     # Structural part pools cleanly separated by phase (100% from 51-car master vocab!)
     struct_pool = [
         part_to_idx[p]
-        for p in ("3034", "3031", "3035", "3020", "3021", "3022", "3023b", "3710", "3795", "3666", "3460", "3623", "3004", "3010", "3007", "3009", "3001", "3005", "4079")
+        for p in ("60479", "3034", "3031", "3035", "3020", "3021", "3022", "3023b", "3710", "3795", "3666", "3460", "3623", "3004", "3010", "3007", "3009", "3001", "3005", "4079")
         if p in part_to_idx
     ]
     snot_host_pool = [part_to_idx[p] for p in ("44728", "99207", "99780", "99781", "4070") if p in part_to_idx]
@@ -961,52 +1033,51 @@ def generate_v3_car(
     roof_pool = [part_to_idx[p] for p in ("3031", "3032", "3034", "3020", "3795", "3021", "3023b", "3710") if p in part_to_idx]
     skin_large_pool = [
         part_to_idx[p]
-        for p in ("11477", "15068", "93606", "50950", "6636", "2431", "63864", "3068b", "3069b", "2412b", "3068bp87")
+        for p in ("11477", "15068", "93606", "50950", "44126", "50943", "6636", "2431", "63864", "3068b", "3069b", "2412b", "3068bp87")
         if p in part_to_idx
     ]
     skin_detail_pool = [
         part_to_idx[p]
-        for p in ("3069b", "3068b", "63864", "2431", "11477", "15068", "3070b", "98138", "54200", "2412b")
+        for p in ("3069b", "3068b", "63864", "2431", "11477", "15068", "3070b", "98138", "54200", "2412b", "4150p01")
         if p in part_to_idx
     ]
 
-    # Strict 5-Phase Execution Schedule (Beltline -> SNOT Brackets -> Canopy & Thin Roof -> Full Smooth Skin -> SNOT Fascia)
+    # Strict 5-Phase Execution Schedule (Creator 1.1: thin beltline, open-top windscreen, anti-shingle skin!)
     phases: List[Tuple[str, int, Sequence[int], np.ndarray, np.ndarray, int, bool, bool]] = [
-        # Phase 1a: Flat continuous lower beltline leaving 3.2-6.4mm headroom for smooth exterior skinning!
-        ("beltline", 1, struct_pool, np.array([-car_half_x, chassis_y_mm - 3.2, -car_half_z]), np.array([car_half_x, beltline_y - 1.5, car_half_z]), 28 if is_8w else 20, False, False),
-        # Phase 1b: Dedicated SNOT bracket hosts (44728 / 99207 / 99781) on front (+X), rear (-X) & doors (+/-Z)!
-        ("snot_hosts", 1, snot_host_pool, np.array([-car_half_x, chassis_y_mm - 3.2, -car_half_z]), np.array([car_half_x, beltline_y + 2.0, car_half_z]), 10 if is_8w else 8, True, False),
+        ("beltline", 1, struct_pool, np.array([-car_half_x, chassis_y_mm - 3.2, -car_half_z]), np.array([car_half_x, beltline_y + 3.5, car_half_z]), 22 if is_8w else 16, False, False),
+        ("snot_hosts", 1, snot_host_pool, np.array([-car_half_x, chassis_y_mm - 3.2, -car_half_z]), np.array([car_half_x, beltline_y + 1.0, car_half_z]), 10 if is_8w else 8, True, False),
     ]
-    if not open_top and canopy_pool:
+    if canopy_pool:
         phases.append(
-            ("canopy", 2, canopy_pool, np.array([-wheel_x_abs + 4.0, chassis_y_mm + 4.0, -car_half_z + 4.0]), np.array([wheel_x_abs - 4.0, beltline_y + 28.0, car_half_z - 4.0]), 2, False, True)
+            ("canopy", 2, canopy_pool, np.array([-wheel_x_abs + 4.0, chassis_y_mm + 4.0, -car_half_z + 4.0]), np.array([wheel_x_abs - 4.0, beltline_y + 30.0, car_half_z - 4.0]), 2, False, True)
         )
-    # Rear C-pillars & upper haunches (strictly studded)
     phases.append(
-        ("rear_struct", 1, struct_pool, np.array([-car_half_x, beltline_y - 4.0, -car_half_z]), np.array([-wheel_x_abs + 20.0, beltline_y + 12.0, car_half_z]), 8 if is_8w else 6, False, False)
+        ("rear_struct", 1, struct_pool, np.array([-car_half_x, beltline_y - 4.0, -car_half_z]), np.array([-wheel_x_abs + 18.0, beltline_y + (6.5 if open_top else 10.5), car_half_z]), (5 if open_top else 7) if is_8w else (4 if open_top else 5), False, False)
     )
     if not open_top:
         phases.append(
-            ("roof_bridge", 2, roof_pool, np.array([-wheel_x_abs + 8.0, beltline_y + 4.0, -car_half_z + 6.0]), np.array([wheel_x_abs - 6.0, beltline_y + 24.0, car_half_z - 6.0]), 10 if is_8w else 8, False, False)
+            ("roof_bridge", 2, roof_pool, np.array([-wheel_x_abs + 8.0, beltline_y + 4.0, -car_half_z + 6.0]), np.array([wheel_x_abs - 6.0, beltline_y + 20.0, car_half_z - 6.0]), 5 if is_8w else 4, False, False)
         )
-    # Phase 3a: Large sleek tiles & curved slopes sealing ALL top surfaces (zero premature stop!)
     phases.append(
-        ("skin_large", 3, skin_large_pool, np.array([-car_half_x, chassis_y_mm + 4.0, -car_half_z]), np.array([car_half_x, beltline_y + 30.0, car_half_z]), 44 if is_8w else 34, False, False)
+        ("skin_large", 3, skin_large_pool, np.array([-car_half_x, chassis_y_mm + 4.0, -car_half_z]), np.array([car_half_x, beltline_y + 26.0, car_half_z]), 38 if is_8w else 30, False, False)
     )
-    # Phase 3b: Fine smooth tile finishing on any remaining exposed 1x1/1x2 exterior studs
     phases.append(
-        ("skin_fine", 3, skin_detail_pool, np.array([-car_half_x, chassis_y_mm + 4.0, -car_half_z]), np.array([car_half_x, beltline_y + 30.0, car_half_z]), 24 if is_8w else 18, False, False)
+        ("skin_fine", 3, skin_detail_pool, np.array([-car_half_x, chassis_y_mm + 4.0, -car_half_z]), np.array([car_half_x, beltline_y + 26.0, car_half_z]), 20 if is_8w else 16, False, False)
     )
 
     canopy_placed_pid: Optional[str] = None
+    canopy_box: Optional[Tuple[np.ndarray, np.ndarray]] = None
     seat_count = 0
     global_t = 0
+    flat_tile_set = {"3068b", "3069b", "3070b", "2431", "6636", "63864", "4162", "2412b", "3068bp87"}
 
     try:
         for pname, ph_id, cand_pool, box_lo, box_hi, max_steps, snot_host_mode, canopy_only in phases:
-            if pname == "roof_bridge" and canopy_placed_pid in ("41751", "62360"):
-                # One-piece bubble canopy already forms the sleek roof -> skip extra roof slabs!
+            if pname == "roof_bridge" and canopy_placed_pid == "41751":
                 continue
+            eff_hi = box_hi.copy()
+            if pname == "roof_bridge" and canopy_box is not None:
+                eff_hi[1] = min(eff_hi[1], float(canopy_box[1][1]) + 2.0)
             for local_s in range(max_steps):
                 if canopy_only and canopy_placed_pid is not None:
                     break
@@ -1023,7 +1094,7 @@ def generate_v3_car(
                     existing_insts=insts,
                     existing_conns=conns,
                     box_lo=box_lo,
-                    box_hi=box_hi,
+                    box_hi=eff_hi,
                     car_half_x=car_half_x,
                     car_half_z=car_half_z,
                     wheel_x_abs=wheel_x_abs,
@@ -1039,6 +1110,10 @@ def generate_v3_car(
                     cockpit_x_range=cockpit_x_range,
                     cockpit_half_z=cockpit_half_z,
                     cockpit_y_range=cockpit_y_range,
+                    canopy_box=canopy_box,
+                    canopy_is_bubble=(canopy_placed_pid == "41751"),
+                    open_top=open_top,
+                    beltline_y=beltline_y,
                     snot_host_mode=snot_host_mode,
                     canopy_only=canopy_only,
                     max_candidates=84 if ph_id == 3 else 72,
@@ -1050,7 +1125,6 @@ def generate_v3_car(
                     model, spec_t, ph_id, cur_top_h, tgt_top_h, cur_side_w, tgt_side_w, hist_toks, moves, device
                 )
 
-                # Combine V3 learned candidate ranking score with explicit 3.2 mm surface match, overshoot & seam flatness!
                 adj = np.zeros(len(moves), dtype=np.float32)
                 for i, mv in enumerate(moves):
                     gf = mv.geom_feat
@@ -1059,57 +1133,81 @@ def generate_v3_car(
                     side_imp = float(gf[6])
                     side_over = float(gf[7])
                     pid = vocab[mv.part_idx]
+                    px, py, pz = float(mv.inst.position[0]), float(mv.inst.position[1]), float(mv.inst.position[2])
 
                     sc = float(neural_scores[i])
                     if canopy_only:
-                        pref_bonus = 3.0 if pid == preferred_canopies[0] else (1.8 if pid in ("41751", "62360") else 0.5)
-                        sc += pref_bonus + 1.0 * mv.n_support - 2.0 * max(0.0, top_over - 0.08)
+                        p_idx_pref = preferred_canopies.index(pid) if pid in preferred_canopies else 2
+                        pref_bonus = 2.4 if p_idx_pref == 0 else (1.5 if p_idx_pref == 1 else 0.7)
+                        min_good_y = 28.5 if pid in ("62360", "41751") else 25.2
+                        sunk_pen = -9.0 if py < min_good_y else 0.0
+                        cowl_bonus = 0.85 * (py - chassis_y_mm) + sunk_pen
+                        sc += pref_bonus + cowl_bonus + 0.9 * mv.n_support - 1.5 * max(0.0, top_over - 0.14)
                     elif snot_host_mode:
-                        sc += (2.5 if pid in ("44728", "99207") else 0.5) + 4.0 * side_imp - 3.0 * top_over
+                        sc += (2.2 if pid in ("44728", "99207") else 0.6) + 4.0 * side_imp - 4.0 * top_over
                     elif pname == "roof_bridge":
-                        # Thin closed roof spanning windshield top -> rear C-pillars
                         sc += (
                             5.0 * top_imp
                             + 1.2 * min(4, mv.n_support)
-                            - 4.0 * max(0.0, top_over - 0.12)
+                            - 6.0 * max(0.0, top_over - 0.08)
                             + (1.2 if pid in ("3031", "3032", "3034", "3020", "3795") else 0.0)
                         )
                     elif ph_id == 3:
-                        # V3.1 Full Smooth Skinning: seal EVERY exposed top stud cleanly with sleek large tiles & curved slopes!
-                        # Allow 1-plate (3.2mm = 0.04) skinning headroom without punishing smooth top capping!
-                        excess_over = max(0.0, top_over - 0.06)
+                        excess_over = max(0.0, top_over - 0.04)
+                        on_central = abs(px) < wheel_x_abs - 12.0
+                        on_high = py >= beltline_y + 6.0
+                        if pid in flat_tile_set:
+                            style_b = 2.1 if (on_central or on_high) else 1.4
+                        elif pid in LONGITUDINAL_CURVED:
+                            style_b = -3.2 if (on_central and on_high) else (2.0 if (px >= 24.0 or px <= -wheel_x_abs + 14.0) else -0.5)
+                        else:
+                            style_b = 0.2
+                        hood_b = 1.5 if px >= 24.0 else 0.0
                         sc += (
                             0.45 * sc
-                            + 5.0 * top_imp
+                            + 5.5 * top_imp
                             + 2.5 * side_imp
-                            - 6.0 * excess_over
-                            - 3.5 * mv.seam_step
-                            + 1.65 * min(6, mv.n_support) * (1.35 if mv.is_mir else 1.0)
-                            + (1.35 if pid in ("11477", "15068", "93606", "6636", "2431", "63864", "3068b", "3069b") else 0.35)
+                            - 10.0 * excess_over
+                            - 4.0 * mv.seam_step
+                            + 1.55 * min(6, mv.n_support) * (1.3 if mv.is_mir else 1.0)
+                            + style_b
+                            + hood_b
                         )
                     else:
-                        # Structural phase: build flat thin beltline leaving headroom for smooth top skinning!
+                        is_big = pid in ("3034", "3031", "3020", "3795", "3460", "3666")
+                        sill_b = 1.5 if (abs(pz) >= car_half_z - 12.0 and -wheel_x_abs + 8.0 <= px <= wheel_x_abs - 6.0 and py <= beltline_y - 3.0 and is_big) else 0.0
+                        seat_b = 2.6 if (open_top and pid in SEAT_PARTS) else 0.0
                         sc += (
                             7.0 * top_imp
                             + 5.0 * side_imp
-                            - 10.0 * top_over
-                            - 6.0 * side_over
-                            - 3.0 * mv.seam_step
+                            - 12.0 * top_over
+                            - 6.5 * side_over
+                            - 3.5 * mv.seam_step
                             + 0.35 * min(4, mv.n_support)
-                            + (0.8 if pid in ("3034", "3031", "3020", "3795", "3460", "3666") else 0.0)
+                            + (0.7 if is_big else 0.0)
+                            + sill_b
+                            + seat_b
                         )
                     adj[i] = sc
 
                 ranked_idx = list(np.argsort(-adj))
-                if sample_temp > 0.05 and len(ranked_idx) > 1:
-                    tk = min(3, len(ranked_idx))
+                if ph_id == 3 and local_s >= 16:
+                    best_mv = moves[ranked_idx[0]]
+                    if float(best_mv.geom_feat[2]) < 0.0002 and float(best_mv.geom_feat[3]) > 0.11:
+                        break
+
+                ph_temp = 0.75 if canopy_only else (0.55 if pname in ("beltline", "snot_hosts") else (0.45 if pname == "skin_large" else 0.22))
+                eff_temp = max(sample_temp, ph_temp) if sample_temp > 0.0 else ph_temp
+                if eff_temp > 0.05 and len(ranked_idx) > 1:
+                    tk = min(4 if canopy_only else 5, len(ranked_idx))
                     sub = np.array(ranked_idx[:tk])
-                    sub_s = (adj[sub] - adj[sub].max()) / sample_temp
-                    probs = np.exp(sub_s)
-                    probs /= probs.sum()
-                    pick0 = int(rng.choice(sub, p=probs))
-                    ranked_idx.remove(pick0)
-                    ranked_idx.insert(0, pick0)
+                    gaps = adj[sub] - adj[sub[0]]
+                    probs = np.where(gaps < -3.5, 0.0, np.exp(gaps / eff_temp))
+                    if probs.sum() > 0:
+                        probs /= probs.sum()
+                        pick0 = int(rng.choice(sub, p=probs))
+                        ranked_idx.remove(pick0)
+                        ranked_idx.insert(0, pick0)
 
                 committed: Optional[V3LegalMove] = None
                 for ci in ranked_idx[:12]:
@@ -1133,6 +1231,7 @@ def generate_v3_car(
                 chosen_pid = vocab[committed.part_idx]
                 if chosen_pid in CANOPY_PARTS:
                     canopy_placed_pid = chosen_pid
+                    canopy_box = committed.boxes[0]
                 if chosen_pid in SEAT_PARTS:
                     seat_count += 2 if committed.mirror_inst is not None else 1
                 for b0, b1 in committed.boxes:
@@ -1228,6 +1327,8 @@ def run_v3_demo(ckpt_path: Optional[Path] = None) -> List[V3GenResult]:
     cfg = V3Config(**payload["config"])
     vocab = payload["vocab"]
     geom_table = payload["geom_table"]
+    style_bank_mu = payload.get("style_bank_mu")
+    style_bank_specs = payload.get("style_bank_specs")
 
     model = V3AssemblySolverModel(cfg).to(device)
     model.load_state_dict(payload["state_dict"])
@@ -1264,6 +1365,8 @@ def run_v3_demo(ckpt_path: Optional[Path] = None) -> List[V3GenResult]:
                 open_top=is_open,
                 sample_temp=temp,
                 seed=300 + idx,
+                style_bank_mu=style_bank_mu,
+                style_bank_specs=style_bank_specs,
                 tcs_worker=worker,
             )
             results.append(r)

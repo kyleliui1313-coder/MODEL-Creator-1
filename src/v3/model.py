@@ -37,11 +37,12 @@ CAND_GEOM_DIM = 12
 class V3Config:
     vocab_size: int = 79
     spec_dim: int = 12
+    style_dim: int = 12
     d_model: int = 320
     n_heads: int = 8
     n_layers: int = 6
     d_ff: int = 1024
-    max_hist_len: int = 48
+    max_hist_len: int = 80
     dropout: float = 0.1
 
     def to_dict(self) -> Dict[str, object]:
@@ -49,12 +50,35 @@ class V3Config:
 
 
 class MultiViewSurfacePlanner(nn.Module):
-    """Level-1: Predicts exact bilateral Z-symmetric 3.2 mm multi-view surface maps + 3D blueprint."""
+    """Level-1 CVAE: Predicts diverse, crisp bilateral Z-symmetric 3.2 mm multi-view surfaces from (spec, style_z)."""
 
-    def __init__(self, spec_dim: int = 12, hidden: int = 256) -> None:
+    def __init__(self, spec_dim: int = 12, style_dim: int = 12, hidden: int = 256) -> None:
         super().__init__()
+        self.spec_dim = spec_dim
+        self.style_dim = style_dim
+
+        # Training-only lightweight style encoder q(z | top_h, side_w, spec) -> (mu, logvar)
+        self.style_cnn = nn.Sequential(
+            nn.Conv2d(2, 24, kernel_size=3, stride=2, padding=1),   # 24x12
+            nn.GroupNorm(4, 24),
+            nn.GELU(),
+            nn.Conv2d(24, 48, kernel_size=3, stride=2, padding=1),  # 12x6
+            nn.GroupNorm(8, 48),
+            nn.GELU(),
+            nn.Conv2d(48, 64, kernel_size=3, stride=2, padding=1),  # 6x3
+            nn.GroupNorm(8, 64),
+            nn.GELU(),
+            nn.AdaptiveAvgPool2d((2, 2)),
+            nn.Flatten(),  # 256
+        )
+        self.style_fc = nn.Sequential(
+            nn.Linear(256 + spec_dim, 128),
+            nn.GELU(),
+            nn.Linear(128, style_dim * 2),
+        )
+
         self.spec_mlp = nn.Sequential(
-            nn.Linear(spec_dim, hidden),
+            nn.Linear(spec_dim + style_dim, hidden),
             nn.GELU(),
             nn.Linear(hidden, hidden),
             nn.GELU(),
@@ -101,11 +125,23 @@ class MultiViewSurfacePlanner(nn.Module):
             nn.Conv3d(16, 3, kernel_size=3, padding=1),
         )
 
+    def encode_style(
+        self, top_h: torch.Tensor, side_w: torch.Tensor, spec_vec: torch.Tensor
+    ) -> Tuple[torch.Tensor, torch.Tensor]:
+        mv = torch.stack([top_h, side_w], dim=1)  # (B, 2, 48, 24)
+        feat = self.style_cnn(mv)
+        stats = self.style_fc(torch.cat([feat, spec_vec], dim=-1))
+        mu, logvar = stats.chunk(2, dim=-1)
+        logvar = torch.clamp(logvar, -6.0, 2.0)
+        return mu, logvar
+
     def forward(
-        self, spec_vec: torch.Tensor
+        self, spec_vec: torch.Tensor, style_z: torch.Tensor | None = None
     ) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor]:
-        h = self.spec_mlp(spec_vec)
         B = spec_vec.size(0)
+        if style_z is None:
+            style_z = torch.zeros((B, self.style_dim), dtype=spec_vec.dtype, device=spec_vec.device)
+        h = self.spec_mlp(torch.cat([spec_vec, style_z], dim=-1))
 
         out_2d = torch.sigmoid(self.dec_2d(self.seed_2d(h).view(B, 96, 6, 3)))  # (B, 2, 48, 24)
         top_h = out_2d[:, 0]
@@ -123,9 +159,9 @@ class MultiViewSurfacePlanner(nn.Module):
 
     @torch.no_grad()
     def predict_surfaces(
-        self, spec_vec: torch.Tensor
+        self, spec_vec: torch.Tensor, style_z: torch.Tensor | None = None
     ) -> Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
-        top_h, side_w, front_d, rear_d, bp3_logits = self.forward(spec_vec)
+        top_h, side_w, front_d, rear_d, bp3_logits = self.forward(spec_vec, style_z=style_z)
         return (
             top_h[0].cpu().numpy(),
             side_w[0].cpu().numpy(),
@@ -306,7 +342,7 @@ class V3AssemblySolverModel(nn.Module):
     def __init__(self, cfg: V3Config) -> None:
         super().__init__()
         self.cfg = cfg
-        self.planner = MultiViewSurfacePlanner(spec_dim=cfg.spec_dim)
+        self.planner = MultiViewSurfacePlanner(spec_dim=cfg.spec_dim, style_dim=cfg.style_dim)
         self.ranker = V3CandidateRanker(cfg)
 
     def count_parameters(self) -> Tuple[int, int, int]:

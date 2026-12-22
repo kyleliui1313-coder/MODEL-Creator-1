@@ -41,6 +41,8 @@ from env.ldraw_env import LDrawCollisionChecker
 
 MODEL_CREATOR_ROOT = Path(__file__).resolve().parents[2]
 CARS50_DIR = MODEL_CREATOR_ROOT.parent / "artifacts" / "Cars50-JSON"
+APEX50_DIR = Path(r"D:\work\toycreator_x\artifacts\Apex50-JSON")
+VISTA50_DIR = Path(r"D:\work\toycreator_x\artifacts\Vista50-JSON")
 GT8_PATH = MODEL_CREATOR_ROOT.parent / "artifacts" / "GT8" / "GT8.json"
 OUT_NPZ = MODEL_CREATOR_ROOT / "data" / "preprocessed" / "v3_master_dataset.npz"
 OUT_META = MODEL_CREATOR_ROOT / "data" / "preprocessed" / "v3_master_meta.json"
@@ -72,7 +74,7 @@ SNOT_HOST_PARTS = {"44728", "99207", "99780", "99781", "99206", "2436a", "36840"
 SMOOTH_SKIN_PARTS = {
     "3069b", "3068b", "3070b", "2431", "6636", "63864", "4162", "2412b", "98138",
     "11477", "15068", "93606", "50950", "93273", "85984", "54200", "3040b", "3039",
-    "3068bp81", "3068bp87",
+    "3068bp81", "3068bp87", "44126", "4150p01", "50943", "43712", "98281",
 }
 SEAT_PARTS = {"4079"}
 
@@ -513,10 +515,14 @@ def build_v3_master_dataset(n_order_augs: int = 8, seed: int = 42) -> None:
     cat = PartCatalog(include_ldraw=True)
     coll = LDrawCollisionChecker(cat)
 
-    # 1. Load all 50 master cars + GT8.json (51 pristine TCS-L2-verified cars!)
+    # 1. Load all 50 Cars50 + GT8.json + 50 Apex50 + 50 Vista50 (151 pristine TCS-L2-verified master cars!)
     car_files = sorted(CARS50_DIR.rglob("*.json"))
     if GT8_PATH.exists():
         car_files.append(GT8_PATH)
+    if APEX50_DIR.exists():
+        car_files.extend(sorted(APEX50_DIR.rglob("*.json")))
+    if VISTA50_DIR.exists():
+        car_files.extend(sorted(VISTA50_DIR.rglob("*.json")))
 
     cars_docs: List[Tuple[str, dict]] = []
     part_counts = Counter()
@@ -527,15 +533,18 @@ def build_v3_master_dataset(n_order_augs: int = 8, seed: int = 42) -> None:
             part_counts[i["partId"]] += 1
         cars_docs.append((fp.stem, doc))
 
-    # 100.0% vocabulary coverage over ALL 51 master cars!
+    # 100.0% vocabulary coverage over ALL 151 master cars!
     vocab = ["<BOS>", "<EOS>"] + [p for p, _ in part_counts.most_common()]
     part_to_idx = {p: i for i, p in enumerate(vocab)}
     print(f"[V3 Dataset] Loaded {len(cars_docs)} pristine TCS-L2 master cars | vocab={len(vocab)} (100.0% coverage!)")
 
     geom_table = build_part_geom_table(vocab, cat, coll)
 
-    # 2. Stratified set-level Train/Val split (hold out 5 diverse cars strictly for validation!)
-    val_indices = {1, 11, 21, 31, 41}  # 5 distinct archetypes across the 50-car series
+    # 2. Stratified set-level Train/Val split (hold out 15 diverse cars across Cars50 + Apex50 + Vista50 strictly for validation!)
+    val_indices = {
+        i for i in (1, 11, 21, 31, 41, 53, 63, 73, 83, 93, 103, 113, 123, 133, 143)
+        if i < len(cars_docs)
+    }
     train_cars_docs = [cars_docs[i] for i in range(len(cars_docs)) if i not in val_indices]
     val_cars_docs = [cars_docs[i] for i in range(len(cars_docs)) if i in val_indices]
 

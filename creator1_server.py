@@ -23,7 +23,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="MODEL-Creator-1 Local Inference Server & CLI")
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8765)
-    ap.add_argument("--model", type=str, default=str(ROOT / "creator1-v1-9m.pt"))
+    default_model = ROOT / "creator1-v1.1-9m.pt"
+    if not default_model.exists():
+        default_model = ROOT / "creator1-v1-9m.pt"
+    ap.add_argument("--model", type=str, default=str(default_model))
     ap.add_argument("--generate", type=str, default=None, help="One-shot CLI generation prompt")
     ap.add_argument("--preset", type=str, default="gt")
     ap.add_argument("--width", type=int, default=None)

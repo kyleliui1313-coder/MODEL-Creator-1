@@ -3,6 +3,7 @@
 *.pth
 *.onnx
 *.npz
+*.zip
 
 # Python & IDE
 __pycache__/
